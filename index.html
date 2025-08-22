@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo/login.css">
+    <title>Login</title>
+</head>
+<body>
+    <main>
+        <h1>LOGIN</h1>
+        <form action="javascript/login.js" method="post" autocomplete="on">
+            <div>
+                <label for="inome"></label>
+                <input type="text" name="nome" id="inome" autocomplete="username" placeholder="Nome de Usuário" min="3" max="50" required>
+            </div>
+            <div>
+                <label for="isenha"></label>
+                <input type="password" name="senha" id="isenha" min="8" max="16" placeholder="Senha" required>
+            </div>
+            <div>
+                <input type="submit" value="Login" id="button">
+            </div>
+        </form>
+        <p>
+            <a href="#">Esqueceu a Senha?</a>
+        </p>
+    </main>
+</body>
+</html>

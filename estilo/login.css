@@ -1,0 +1,77 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'Roboto Condesed';
+    src: url(../fontes/Roboto_Condensed/RobotoCondensed-VariableFont_wght.ttf) format(truetype);
+}
+
+:root {
+    --cor1:#04295c;
+    --cor2:#1357be;
+    --cor3:#548de4;
+    --cor4:#007bff;
+    --cor5:white;
+    --cor6:gray;
+    --cor7:#1160d6;
+}
+
+body {
+    background-image: linear-gradient(to right, var(--cor1) 10%, var(--cor2), var(--cor3));
+    font-family: 'Roboto Condesed';
+}
+
+main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    text-align: center;
+    font-size: 2.2em;
+    margin-bottom: 30px;
+}
+
+div {
+    margin-bottom: 10px;
+}
+
+input {
+    padding: 10px 50px 10px 50px;
+    border: none;
+}
+
+input#button {
+    background-color: var(--cor4);
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    border-radius: 10px;
+    padding-left: 112px;
+    padding-right: 112px;
+    box-sizing: border-box;
+}
+
+input#button:hover {
+    box-shadow: 3px 3px 7px rgba(0, 0, 0, 0.562);
+    border: 1px solid white;
+    transition: 0.5s;
+}
+
+p {
+    text-align: center;
+}
+
+p > a {
+    color: gray;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+p > a:hover {
+    text-decoration: underline;
+}
